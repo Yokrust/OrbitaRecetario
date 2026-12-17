@@ -16,7 +16,9 @@ supabase/
 │   ├── 20261212170000_menu_anticafe.sql        categorías del menú, servicio, sin tamaño, sin cifra
 │   ├── 20261212180000_capas_licor_fruta_jamaica.sql
 │   ├── 20261213130000_vasos_y_edicion.sql      vasos, cantidades por vaso, permisos para editar desde la app
-│   └── 20261213130100_datos_vasos_y_shots.sql  pone vaso a las recetas que ya hay y el espresso en shots
+│   ├── 20261213130100_datos_vasos_y_shots.sql  pone vaso a las recetas que ya hay y el espresso en shots
+│   ├── 20261213200000_categoria_limonadas.sql  sección limonadas (solo añade el valor)
+│   └── 20261213200100_datos_limonadas.sql      pasa la limonada a su sección
 ├── seed.sql                         GENERADO desde shared/seed/recetas.json (no editar a mano)
 └── scripts/
     ├── validar-seed.ts              valida el JSON contra el contrato
@@ -135,8 +137,8 @@ El *project ref* es el identificador que aparece en la URL del panel
 (`supabase.com/dashboard/project/<REF>`). `link` pide la contraseña de la base de datos.
 
 **Opción B — sin instalar nada:** en el panel, **SQL Editor → New query**, pega el contenido de cada
-archivo de `supabase/migrations/` **en orden** (`…11150000`, `…11150100`, `…11150200`, `…11170000`, `…12170000`, `…12180000`, `…13130000`, `…13130100`) y pulsa **Run**
-después de cada uno.
+archivo de `supabase/migrations/` **en orden** (`…11150000`, `…11150100`, `…11150200`, `…11170000`, `…12170000`, `…12180000`, `…13130000`, `…13130100`, `…13200000`,
+`…13200100`) y pulsa **Run** después de cada uno.
 
 ## 3 · Cargar las recetas en una base nueva
 
