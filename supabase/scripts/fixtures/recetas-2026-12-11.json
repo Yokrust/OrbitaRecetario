@@ -1,0 +1,1413 @@
+[
+  {
+    "id": "79d01cd8-804d-539a-9d59-4afb8dc518e9",
+    "slug": "espresso",
+    "nombre": "Espresso doble",
+    "categoria": "espresso",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 4,
+    "rendimiento": "4 oz",
+    "tamanos_disponibles": [
+      4
+    ],
+    "vaso": "Taza de espresso 4 oz, precalentada",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "4": 36
+        },
+        "nota": "18 g → 36 g en 26–30 s"
+      }
+    ],
+    "pasos": [
+      "Purga el grupo 2 s y seca el portafiltro.",
+      "Muele la dosis de café, distribuye y tampea parejo.",
+      "Pon la taza precalentada sobre la báscula y tara.",
+      "Extrae hasta el rendimiento indicado, en 26–30 s. Si llega antes de 26 s, afina la molienda; si pasa de 30 s, ábrela.",
+      "Sirve de inmediato con un vaso de agua mineral al lado."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/espresso.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Es la base de todas las bebidas con espresso: si este no sale en rango, no sirvas lo demás.",
+    "activa": true,
+    "orden": 10,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "c8ea8527-2ab6-5d0e-a8b4-fd8be2d6b5e8",
+    "slug": "espresso-macchiato",
+    "nombre": "Espresso macchiato",
+    "categoria": "espresso",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 4,
+    "rendimiento": "4 oz",
+    "tamanos_disponibles": [
+      4
+    ],
+    "vaso": "Taza de espresso 4 oz, precalentada",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "4": 36
+        }
+      },
+      {
+        "nombre": "Espuma de leche",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "espuma",
+        "escala": "fija",
+        "nota": "una cucharada de microespuma, al centro"
+      }
+    ],
+    "pasos": [
+      "Extrae el espresso directo en la taza.",
+      "Texturiza un fondo de leche entera en la jarra pequeña hasta 60 °C, con bastante aire.",
+      "Golpea la jarra en la barra y gírala para unir la espuma.",
+      "Pon la espuma de leche en el centro del espresso, con cuchara.",
+      "Sirve sin remover."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina",
+      "temperatura_texturizado_c": 60
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/espresso-macchiato.jpg",
+    "leches_alternativas": [
+      "avena",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 20,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "0290a114-27e8-57c2-9e75-ee31ed620041",
+    "slug": "cortado",
+    "nombre": "Cortado",
+    "categoria": "espresso",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 4,
+    "rendimiento": "4 oz",
+    "tamanos_disponibles": [
+      4
+    ],
+    "vaso": "Vaso de vidrio 4 oz",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "4": 36
+        }
+      },
+      {
+        "nombre": "Leche entera",
+        "cantidad": 60,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "proporcional",
+        "nota": "texturizada, con poca espuma (0.5 cm)"
+      }
+    ],
+    "pasos": [
+      "Extrae el espresso directo en el vaso.",
+      "Texturiza la leche hasta 60 °C metiendo muy poco aire.",
+      "Vierte la leche desde cerca del vaso, a ritmo constante, hasta el borde.",
+      "Sirve sobre plato con cucharita."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina",
+      "temperatura_texturizado_c": 60
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/cortado.jpg",
+    "leches_alternativas": [
+      "avena",
+      "almendra",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 30,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "86c8cf7e-fa2d-534e-b0d3-6a74b15db840",
+    "slug": "flat-white",
+    "nombre": "Flat white",
+    "categoria": "espresso",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 8,
+    "rendimiento": "8 oz",
+    "tamanos_disponibles": [
+      8
+    ],
+    "vaso": "Taza cerámica 8 oz",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Espresso ristretto",
+        "cantidad": 27,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "8": 27
+        },
+        "nota": "18 g → 27 g en 20–22 s"
+      },
+      {
+        "nombre": "Leche entera",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "proporcional",
+        "nota": "microespuma muy fina, 0.5 cm"
+      }
+    ],
+    "pasos": [
+      "Muele la dosis de café y extrae el ristretto en 20–22 s directo en la taza.",
+      "Texturiza la leche hasta 60 °C con aire solo los primeros 2 s: debe quedar brillante, sin burbujas.",
+      "Vierte desde arriba para integrar la leche con la crema y baja la jarra al final para el dibujo.",
+      "La espuma no debe pasar de 0.5 cm."
+    ],
+    "parametros": {
+      "ratio": "1:1.5",
+      "dosis_g": 18,
+      "rendimiento_g": 27,
+      "tiempo_extraccion_s": 21,
+      "temperatura_agua_c": 93,
+      "temperatura_texturizado_c": 60,
+      "molienda": "fina"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/flat-white.jpg",
+    "leches_alternativas": [
+      "avena",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 40,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "425d3ed7-c44b-5f9c-9a2e-c1890d04131b",
+    "slug": "cappuccino",
+    "nombre": "Cappuccino",
+    "categoria": "espresso",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 8,
+    "rendimiento": "8 oz",
+    "tamanos_disponibles": [
+      8,
+      12
+    ],
+    "vaso": "Taza cerámica 8 / 12 oz",
+    "hielo_g": null,
+    "garnish": "Cacao en polvo (opcional)",
+    "ingredientes": [
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "8": 36,
+          "12": 36
+        }
+      },
+      {
+        "nombre": "Leche entera",
+        "cantidad": 100,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "proporcional",
+        "nota": "primero la leche líquida"
+      },
+      {
+        "nombre": "Espuma de leche",
+        "cantidad": 60,
+        "unidad": "ml",
+        "tipo_capa": "espuma",
+        "escala": "proporcional",
+        "nota": "de la misma jarra, capa de 1.5–2 cm"
+      },
+      {
+        "nombre": "Cacao en polvo",
+        "cantidad": 0.5,
+        "unidad": "g",
+        "tipo_capa": "garnish",
+        "escala": "fija",
+        "nota": "solo si el cliente lo pide"
+      }
+    ],
+    "pasos": [
+      "Extrae el espresso en la taza precalentada.",
+      "Mide en la jarra, en frío, la leche y la espuma juntas: las dos salen de la misma leche.",
+      "Texturiza hasta 62 °C metiendo aire los primeros 4–5 s, hasta que la leche crezca un tercio.",
+      "Golpea y gira la jarra; vierte primero la leche líquida y termina con la espuma.",
+      "Comprueba que la espuma queda entre 1.5 y 2 cm.",
+      "Espolvorea cacao solo si el cliente lo pide."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina",
+      "temperatura_texturizado_c": 62
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/cappuccino.jpg",
+    "leches_alternativas": [
+      "avena",
+      "almendra",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 50,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "c8ef12db-2ec7-5ef0-8c6a-08e6721e207b",
+    "slug": "latte",
+    "nombre": "Latte",
+    "categoria": "espresso",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      8,
+      12,
+      16
+    ],
+    "vaso": "Taza cerámica 8 / 12 / 16 oz",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "8": 36,
+          "12": 36,
+          "16": 54
+        },
+        "nota": "triple en 16 oz"
+      },
+      {
+        "nombre": "Leche entera",
+        "cantidad": 240,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "proporcional",
+        "nota": "microespuma de 1 cm"
+      }
+    ],
+    "pasos": [
+      "Extrae el espresso en la taza precalentada.",
+      "Mide la leche fría en la jarra.",
+      "Texturiza hasta 62 °C con aire los primeros 3 s.",
+      "Golpea y gira la jarra hasta que la leche brille.",
+      "Vierte desde arriba para integrar y baja la jarra para el dibujo (corazón o tulipán)."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina",
+      "temperatura_texturizado_c": 62
+    },
+    "parametros_por_tamano": {
+      "16": {
+        "dosis_g": 27,
+        "rendimiento_g": 54
+      }
+    },
+    "foto_url": "/fotos/latte.jpg",
+    "leches_alternativas": [
+      "avena",
+      "almendra",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 60,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "4c370c7d-19e8-5c6a-ae15-c816d37be271",
+    "slug": "americano",
+    "nombre": "Americano",
+    "categoria": "espresso",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      8,
+      12,
+      16
+    ],
+    "vaso": "Taza cerámica 8 / 12 / 16 oz",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Agua caliente",
+        "cantidad": 240,
+        "unidad": "ml",
+        "tipo_capa": "agua",
+        "escala": "proporcional",
+        "nota": "a 85–90 °C, va primero para conservar la crema"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "8": 36,
+          "12": 36,
+          "16": 54
+        },
+        "nota": "triple en 16 oz"
+      }
+    ],
+    "pasos": [
+      "Sirve el agua caliente de la torre en la taza precalentada.",
+      "Extrae el espresso directamente sobre el agua.",
+      "No remuevas: la crema debe quedar arriba.",
+      "Ofrece leche aparte si el cliente la pide."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina"
+    },
+    "parametros_por_tamano": {
+      "16": {
+        "dosis_g": 27,
+        "rendimiento_g": 54
+      }
+    },
+    "foto_url": "/fotos/americano.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 70,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "253a607c-5968-50ca-9acd-ab35c5588183",
+    "slug": "mocha",
+    "nombre": "Mocha",
+    "categoria": "espresso",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12,
+      16
+    ],
+    "vaso": "Taza cerámica 12 / 16 oz",
+    "hielo_g": null,
+    "garnish": "Cacao en polvo",
+    "ingredientes": [
+      {
+        "nombre": "Salsa de chocolate",
+        "cantidad": 30,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "cacao",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "12": 36,
+          "16": 54
+        },
+        "nota": "mezclar con la salsa"
+      },
+      {
+        "nombre": "Leche entera",
+        "cantidad": 210,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "proporcional",
+        "nota": "texturizada, 1 cm de espuma"
+      },
+      {
+        "nombre": "Cacao en polvo",
+        "cantidad": 0.5,
+        "unidad": "g",
+        "tipo_capa": "garnish",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [
+      "Pon la salsa de chocolate en el fondo de la taza.",
+      "Extrae el espresso encima y mezcla con cucharita hasta integrar la salsa.",
+      "Texturiza la leche hasta 62 °C.",
+      "Vierte la leche y termina con una capa fina de espuma.",
+      "Espolvorea el cacao."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina",
+      "temperatura_texturizado_c": 62
+    },
+    "parametros_por_tamano": {
+      "16": {
+        "dosis_g": 27,
+        "rendimiento_g": 54
+      }
+    },
+    "foto_url": "/fotos/mocha.jpg",
+    "leches_alternativas": [
+      "avena",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 80,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "ee91c1ed-cfcd-5dba-a06e-fe2af6a08a15",
+    "slug": "v60",
+    "nombre": "V60",
+    "categoria": "filtrado",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12
+    ],
+    "vaso": "Taza cerámica 12 oz",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Café filtrado V60",
+        "cantidad": 280,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "proporcional",
+        "nota": "20 g de café · 320 g de agua"
+      }
+    ],
+    "pasos": [
+      "Enjuaga el filtro de papel con agua caliente y desecha esa agua.",
+      "Muele la dosis de café y nivela la cama en el filtro.",
+      "Tara la báscula y arranca el cronómetro.",
+      "Preinfusión: moja todo el café en espiral y espera hasta 0:35.",
+      "Vierte el resto del agua en espiral, en tres vertidos: hasta la mitad del total (1:05), hasta tres cuartos (1:40) y hasta completarla (2:10).",
+      "Gira suavemente el cono y deja drenar: debe terminar entre 2:45 y 3:15.",
+      "Sirve en la taza precalentada."
+    ],
+    "parametros": {
+      "ratio": "1:16",
+      "dosis_g": 20,
+      "agua_g": 320,
+      "rendimiento_g": 280,
+      "tiempo_extraccion_s": 180,
+      "temperatura_agua_c": 94,
+      "molienda": "media-fina"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/v60.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Si termina antes de 2:45, afina la molienda; si pasa de 3:15, ábrela.",
+    "activa": true,
+    "orden": 90,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "99059fa8-634e-5f71-99c5-cbd8634c1374",
+    "slug": "chemex",
+    "nombre": "Chemex",
+    "categoria": "filtrado",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz",
+    "tamanos_disponibles": [
+      16
+    ],
+    "vaso": "Taza cerámica 16 oz (se sirve desde la Chemex)",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Café filtrado Chemex",
+        "cantidad": 420,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "proporcional",
+        "nota": "30 g de café · 480 g de agua"
+      }
+    ],
+    "pasos": [
+      "Coloca el filtro con la parte de tres capas hacia el pico y enjuágalo; desecha el agua.",
+      "Muele la dosis de café y nivélala en el filtro.",
+      "Preinfusión: moja todo el café y espera 45 s.",
+      "Vierte en espiral hasta la mitad del agua (1:30) y luego hasta completarla (2:30), con el nivel siempre constante.",
+      "Deja drenar: debe terminar entre 4:00 y 4:45.",
+      "Retira el filtro, gira la Chemex para mezclar y sirve."
+    ],
+    "parametros": {
+      "ratio": "1:16",
+      "dosis_g": 30,
+      "agua_g": 480,
+      "rendimiento_g": 420,
+      "tiempo_extraccion_s": 270,
+      "temperatura_agua_c": 94,
+      "molienda": "media-gruesa"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/chemex.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 100,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "3df06054-2663-539c-a900-7900875027eb",
+    "slug": "aeropress",
+    "nombre": "Aeropress",
+    "categoria": "filtrado",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 8,
+    "rendimiento": "8 oz",
+    "tamanos_disponibles": [
+      8
+    ],
+    "vaso": "Taza cerámica 8 oz",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Café Aeropress",
+        "cantidad": 200,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "proporcional",
+        "nota": "15 g de café · 225 g de agua"
+      }
+    ],
+    "pasos": [
+      "Pon el filtro de papel en la tapa y enjuágalo con agua caliente.",
+      "Arma la Aeropress en modo invertido y añade la dosis de café molido.",
+      "Arranca el cronómetro y vierte toda el agua a 85 °C.",
+      "Remueve 3 veces y coloca la tapa con el filtro.",
+      "A 1:30 voltea sobre la taza y presiona despacio durante 30 s.",
+      "Para de presionar en cuanto oigas el siseo."
+    ],
+    "parametros": {
+      "ratio": "1:15",
+      "dosis_g": 15,
+      "agua_g": 225,
+      "rendimiento_g": 200,
+      "tiempo_extraccion_s": 120,
+      "temperatura_agua_c": 85,
+      "molienda": "media-fina"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/aeropress.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 110,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "b6934d3d-8055-5a90-bd67-e6cb16b95429",
+    "slug": "cafe-del-dia",
+    "nombre": "Café de filtro del día",
+    "categoria": "filtrado",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      8,
+      12,
+      16
+    ],
+    "vaso": "Taza cerámica 8 / 12 / 16 oz",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Café de filtro (termo)",
+        "cantidad": 300,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "proporcional",
+        "nota": "deja 2 cm libres si piden leche"
+      }
+    ],
+    "pasos": [
+      "Revisa la hora anotada en el termo: el café dura 60 min; si ya pasó, prepara un lote nuevo.",
+      "Lote nuevo: muele la dosis de café por cada litro de agua y prepáralo en la cafetera de filtro a 94 °C.",
+      "Sirve el café desde el termo.",
+      "Si el cliente pide leche, deja 2 cm libres y ofrécela aparte."
+    ],
+    "parametros": {
+      "ratio": "1:16.7",
+      "dosis_g": 60,
+      "agua_g": 1000,
+      "tiempo_extraccion_s": 300,
+      "temperatura_agua_c": 94,
+      "molienda": "media"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/cafe-del-dia.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Anota la hora en el termo cada vez que prepares un lote.",
+    "activa": true,
+    "orden": 120,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "9188d6bb-1705-5185-9097-b1f47a1e1c8d",
+    "slug": "cold-brew",
+    "nombre": "Cold brew",
+    "categoria": "frio",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12,
+      16
+    ],
+    "vaso": "Vaso PET 12 / 16 oz",
+    "hielo_g": 120,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Hielo",
+        "cantidad": 120,
+        "unidad": "g",
+        "tipo_capa": "hielo",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Concentrado de cold brew",
+        "cantidad": 120,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Agua fría filtrada",
+        "cantidad": 90,
+        "unidad": "ml",
+        "tipo_capa": "agua",
+        "escala": "proporcional"
+      }
+    ],
+    "pasos": [
+      "Llena el vaso con el hielo.",
+      "Agrega el concentrado de cold brew.",
+      "Completa con el agua fría y remueve 3 veces.",
+      "Tapa y sirve. Sin endulzar, salvo que lo pidan."
+    ],
+    "parametros": {
+      "ratio": "1:8 (concentrado)",
+      "dosis_g": 125,
+      "agua_g": 1000,
+      "molienda": "gruesa",
+      "tiempo_infusion_min": 1080
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/cold-brew.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Concentrado (la tarde anterior): 125 g de café en molienda gruesa por litro de agua filtrada fría, 18 h en refrigeración, filtrar y rotular con fecha. Dura 5 días. Si piden endulzar: 15 ml de jarabe simple.",
+    "activa": true,
+    "orden": 130,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "963a0a6a-15e1-5ede-bb9b-65c584afa054",
+    "slug": "cold-brew-cold-foam",
+    "nombre": "Cold brew con cold foam de vainilla",
+    "categoria": "frio",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz",
+    "tamanos_disponibles": [
+      16
+    ],
+    "vaso": "Vaso PET 16 oz",
+    "hielo_g": 140,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Hielo",
+        "cantidad": 140,
+        "unidad": "g",
+        "tipo_capa": "hielo",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Concentrado de cold brew",
+        "cantidad": 140,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Agua fría filtrada",
+        "cantidad": 90,
+        "unidad": "ml",
+        "tipo_capa": "agua",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Cold foam de vainilla",
+        "cantidad": 60,
+        "unidad": "ml",
+        "tipo_capa": "espuma",
+        "escala": "proporcional",
+        "nota": "40 ml de leche descremada + 10 ml de crema para batir + 10 ml de jarabe de vainilla"
+      }
+    ],
+    "pasos": [
+      "Llena el vaso con el hielo.",
+      "Agrega el concentrado de cold brew y el agua; remueve 3 veces.",
+      "En una jarrita, bate la leche descremada, la crema y el jarabe de vainilla con el espumador de mano 15 s, hasta que espese.",
+      "Vierte el cold foam despacio sobre una cuchara para que quede flotando.",
+      "Sirve con tapa sin popote o con popote corto, para que se beba a través de la espuma."
+    ],
+    "parametros": {
+      "ratio": "1:8 (concentrado)",
+      "dosis_g": 125,
+      "agua_g": 1000,
+      "molienda": "gruesa",
+      "tiempo_infusion_min": 1080
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/cold-brew-cold-foam.jpg",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": "El concentrado es el mismo del cold brew.",
+    "activa": true,
+    "orden": 140,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "e7634b5a-51a3-527e-b274-62d8aff8b971",
+    "slug": "espresso-tonic",
+    "nombre": "Espresso tonic",
+    "categoria": "frio",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12
+    ],
+    "vaso": "Vaso de vidrio 12 oz",
+    "hielo_g": 120,
+    "garnish": "Rodaja de naranja",
+    "ingredientes": [
+      {
+        "nombre": "Hielo",
+        "cantidad": 120,
+        "unidad": "g",
+        "tipo_capa": "hielo",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Agua tónica",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "agua",
+        "escala": "proporcional",
+        "nota": "bien fría, por el borde"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "12": 36
+        },
+        "nota": "despacio sobre el hielo, para que flote"
+      },
+      {
+        "nombre": "Rodaja de naranja",
+        "cantidad": 1,
+        "unidad": "pza",
+        "tipo_capa": "garnish",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [
+      "Llena el vaso con el hielo.",
+      "Vierte la tónica por el borde, sin agitar, para que no pierda gas.",
+      "Extrae el espresso en una jarrita aparte.",
+      "Viértelo despacio sobre el hielo para que quede en capa encima de la tónica.",
+      "Pon la rodaja de naranja en el borde y sirve sin remover."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/espresso-tonic.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 150,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "7713b7a3-aee9-5ffd-8294-d02f0c0c5b74",
+    "slug": "iced-latte-avena",
+    "nombre": "Iced latte de avena",
+    "categoria": "frio",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12,
+      16
+    ],
+    "vaso": "Vaso PET 12 / 16 oz",
+    "hielo_g": 120,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Hielo",
+        "cantidad": 120,
+        "unidad": "g",
+        "tipo_capa": "hielo",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Bebida de avena barista",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "proporcional",
+        "nota": "bien fría, agitar el envase antes"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "12": 36,
+          "16": 54
+        },
+        "nota": "triple en 16 oz; encima, sin remover"
+      }
+    ],
+    "pasos": [
+      "Llena el vaso con el hielo.",
+      "Agrega la bebida de avena fría.",
+      "Extrae el espresso en una jarrita aparte.",
+      "Viértelo despacio sobre el hielo para que quede la capa oscura arriba.",
+      "Tapa y sirve con popote; el cliente lo mezcla."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina"
+    },
+    "parametros_por_tamano": {
+      "16": {
+        "dosis_g": 27,
+        "rendimiento_g": 54
+      }
+    },
+    "foto_url": "/fotos/iced-latte-avena.jpg",
+    "leches_alternativas": [
+      "entera",
+      "almendra",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "gluten (avena)"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 160,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "81ab1ae7-e195-5f65-989a-53adde4c6ad8",
+    "slug": "latte-vainilla-frio",
+    "nombre": "Latte vainilla frío",
+    "categoria": "frio",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12,
+      16
+    ],
+    "vaso": "Vaso PET 12 / 16 oz",
+    "hielo_g": 120,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Jarabe de vainilla",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Hielo",
+        "cantidad": 120,
+        "unidad": "g",
+        "tipo_capa": "hielo",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Leche entera fría",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "12": 36,
+          "16": 54
+        },
+        "nota": "triple en 16 oz; encima, sin remover"
+      }
+    ],
+    "pasos": [
+      "Pon el jarabe de vainilla en el fondo del vaso.",
+      "Llena con el hielo.",
+      "Agrega la leche fría hasta dos dedos del borde.",
+      "Extrae el espresso en una jarrita y viértelo despacio sobre el hielo.",
+      "Tapa y sirve con popote, sin remover: se ven las tres capas."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina"
+    },
+    "parametros_por_tamano": {
+      "16": {
+        "dosis_g": 27,
+        "rendimiento_g": 54
+      }
+    },
+    "foto_url": "/fotos/latte-vainilla-frio.jpg",
+    "leches_alternativas": [
+      "avena",
+      "almendra",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 170,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "fb5ff5fb-3b16-56fe-8d96-45d572466105",
+    "slug": "chai-latte",
+    "nombre": "Chai latte",
+    "categoria": "sin_cafe",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      8,
+      12,
+      16
+    ],
+    "vaso": "Taza cerámica 8 / 12 / 16 oz",
+    "hielo_g": null,
+    "garnish": "Canela en polvo",
+    "ingredientes": [
+      {
+        "nombre": "Concentrado de chai",
+        "cantidad": 120,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "chai",
+        "escala": "proporcional",
+        "nota": "agitar la botella antes"
+      },
+      {
+        "nombre": "Leche entera",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "proporcional",
+        "nota": "texturizada, 1 cm de espuma"
+      },
+      {
+        "nombre": "Canela en polvo",
+        "cantidad": 0.5,
+        "unidad": "g",
+        "tipo_capa": "garnish",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [
+      "Sirve el concentrado de chai en la taza.",
+      "Texturiza la leche hasta 65 °C.",
+      "Vierte la leche sobre el concentrado y termina con la espuma.",
+      "Espolvorea la canela."
+    ],
+    "parametros": {
+      "temperatura_texturizado_c": 65
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/chai-latte.jpg",
+    "leches_alternativas": [
+      "avena",
+      "almendra",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": "Versión fría: mismo concentrado y leche fría sobre 120 g de hielo, en vaso PET.",
+    "activa": true,
+    "orden": 180,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "030edef8-df1a-5cd1-837d-f0f3af89494a",
+    "slug": "matcha-latte",
+    "nombre": "Matcha latte",
+    "categoria": "sin_cafe",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12,
+      16
+    ],
+    "vaso": "Taza cerámica 12 / 16 oz",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Matcha",
+        "cantidad": 3,
+        "unidad": "g",
+        "tipo_capa": "concentrado",
+        "variante": "matcha",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "12": 3,
+          "16": 4
+        },
+        "nota": "tamizado"
+      },
+      {
+        "nombre": "Agua a 80 °C",
+        "cantidad": 40,
+        "unidad": "ml",
+        "tipo_capa": "agua",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "12": 40,
+          "16": 50
+        },
+        "nota": "batir con chasen o espumador hasta que no queden grumos"
+      },
+      {
+        "nombre": "Leche entera",
+        "cantidad": 225,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "proporcional",
+        "nota": "texturizada, 1 cm de espuma"
+      }
+    ],
+    "pasos": [
+      "Tamiza el matcha directamente en la taza.",
+      "Agrega el agua a 80 °C (nunca hirviendo: amarga el matcha).",
+      "Bate en zigzag hasta que no queden grumos y haya espuma fina.",
+      "Texturiza la leche hasta 60 °C.",
+      "Vierte la leche sobre el matcha batido."
+    ],
+    "parametros": {
+      "temperatura_agua_c": 80,
+      "temperatura_texturizado_c": 60
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/matcha-latte.jpg",
+    "leches_alternativas": [
+      "avena",
+      "almendra"
+    ],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 190,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "4fd87651-73dd-54b9-9a88-12179ff45071",
+    "slug": "chocolate-caliente",
+    "nombre": "Chocolate caliente",
+    "categoria": "sin_cafe",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      8,
+      12,
+      16
+    ],
+    "vaso": "Taza cerámica 8 / 12 / 16 oz",
+    "hielo_g": null,
+    "garnish": "Cacao en polvo",
+    "ingredientes": [
+      {
+        "nombre": "Chocolate amargo 70 %",
+        "cantidad": 30,
+        "unidad": "g",
+        "tipo_capa": "concentrado",
+        "variante": "cacao",
+        "escala": "proporcional",
+        "nota": "en gotas o rallado"
+      },
+      {
+        "nombre": "Leche entera",
+        "cantidad": 270,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "proporcional",
+        "nota": "texturizada con poca espuma"
+      },
+      {
+        "nombre": "Cacao en polvo",
+        "cantidad": 0.5,
+        "unidad": "g",
+        "tipo_capa": "garnish",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [
+      "Pon el chocolate en la taza.",
+      "Texturiza la leche hasta 65 °C con poca espuma.",
+      "Vierte un chorrito de leche sobre el chocolate y mezcla con cuchara hasta tener una crema lisa, sin grumos.",
+      "Completa con el resto de la leche.",
+      "Espolvorea el cacao."
+    ],
+    "parametros": {
+      "temperatura_texturizado_c": 65
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/chocolate-caliente.jpg",
+    "leches_alternativas": [
+      "avena",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "leche",
+      "soya"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 200,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  },
+  {
+    "id": "b639ba13-c2a4-5293-838d-3713c4c53f53",
+    "slug": "limonada-hibisco",
+    "nombre": "Limonada de hibisco",
+    "categoria": "sin_cafe",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12,
+      16
+    ],
+    "vaso": "Vaso PET 12 / 16 oz",
+    "hielo_g": 120,
+    "garnish": "Rodaja de limón",
+    "ingredientes": [
+      {
+        "nombre": "Jarabe simple",
+        "cantidad": 18,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Jugo de limón",
+        "cantidad": 24,
+        "unidad": "ml",
+        "tipo_capa": "otro",
+        "escala": "proporcional",
+        "nota": "exprimido del día"
+      },
+      {
+        "nombre": "Infusión concentrada de hibisco",
+        "cantidad": 90,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Hielo",
+        "cantidad": 120,
+        "unidad": "g",
+        "tipo_capa": "hielo",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Agua mineral",
+        "cantidad": 90,
+        "unidad": "ml",
+        "tipo_capa": "agua",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Rodaja de limón",
+        "cantidad": 1,
+        "unidad": "pza",
+        "tipo_capa": "garnish",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [
+      "Pon el jarabe y el jugo de limón en el vaso.",
+      "Agrega la infusión concentrada de hibisco y mezcla.",
+      "Llena con el hielo.",
+      "Completa con el agua mineral sin remover, para que conserve el gas.",
+      "Pon la rodaja de limón en el borde."
+    ],
+    "parametros": {
+      "temperatura_agua_c": 95,
+      "tiempo_infusion_min": 10
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/limonada-hibisco.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Infusión concentrada: 40 g de flor de hibisco por litro de agua a 95 °C, 10 min; colar, enfriar y rotular. Dura 3 días refrigerada.",
+    "activa": true,
+    "orden": 210,
+    "actualizada_en": "2026-12-11T15:00:00+00:00"
+  }
+]

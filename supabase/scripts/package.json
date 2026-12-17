@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validar": "node validar-seed.ts",
+    "seed": "node generar-seed.ts",
+    "seed:check": "node generar-seed.ts --check",
+    "probar": "node probar-pglite.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3"
+  }
+}

@@ -1,0 +1,20 @@
+# Copias locales: llevan .env.local y volcados de la base real. No se suben.
+/respaldos/
+
+# Claves y entornos (también las de web/, que tiene su propio .gitignore)
+.env*
+!.env.example
+
+# Dependencias y salidas de compilación
+node_modules/
+.next/
+out/
+.wrangler/
+*.tsbuildinfo
+build.log
+
+# Estado local de la CLI de Supabase (proyecto enlazado, URL del pooler)
+supabase/.temp/
+
+# Sistema
+.DS_Store

@@ -1,0 +1,3530 @@
+[
+  {
+    "id": "4c370c7d-19e8-5c6a-ae15-c816d37be271",
+    "slug": "americano",
+    "nombre": "Americano",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz / 16 oz",
+    "tamanos_disponibles": [
+      12,
+      16
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Agua hirviendo",
+        "cantidad": 100,
+        "unidad": "ml",
+        "tipo_capa": "agua",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua al tiempo",
+        "cantidad": 100,
+        "unidad": "ml",
+        "tipo_capa": "agua",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 40,
+        "unidad": "ml",
+        "tipo_capa": "espresso",
+        "escala": "fija",
+        "nota": "doble espresso"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 10,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "07e5db54-d314-51ba-9ef0-04512b2f3a75",
+    "slug": "americano-frio",
+    "nombre": "Americano frío",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz / 16 oz",
+    "tamanos_disponibles": [
+      12,
+      16
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Espresso",
+        "cantidad": 40,
+        "unidad": "ml",
+        "tipo_capa": "espresso",
+        "escala": "fija",
+        "nota": "doble espresso"
+      },
+      {
+        "nombre": "Hielo",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "hielo",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua fría",
+        "cantidad": null,
+        "unidad": null,
+        "medida": "alargar",
+        "tipo_capa": "agua",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/americano-frio.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 20,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "79d01cd8-804d-539a-9d59-4afb8dc518e9",
+    "slug": "espresso",
+    "nombre": "Espresso",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Espresso",
+        "cantidad": 2,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 30,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "0290a114-27e8-57c2-9e75-ee31ed620041",
+    "slug": "cortado",
+    "nombre": "Cortado",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 40,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija",
+        "nota": "se texturizan 100 ml para que alcance; en la bebida van 40 ml"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": "Por confirmar: el menú no dice cuánto espresso lleva.",
+    "activa": true,
+    "orden": 40,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "425d3ed7-c44b-5f9c-9a2e-c1890d04131b",
+    "slug": "cappuccino",
+    "nombre": "Cappuccino",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 220,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 2,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/cappuccino.jpg",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 50,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "86c8cf7e-fa2d-534e-b0d3-6a74b15db840",
+    "slug": "flat-white",
+    "nombre": "Flat white",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 2,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/flat-white.jpg",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 60,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "c8ef12db-2ec7-5ef0-8c6a-08e6721e207b",
+    "slug": "latte",
+    "nombre": "Latte",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/latte.jpg",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 70,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "a4e75b52-9c0f-5a03-bafa-23001ee90ccd",
+    "slug": "latte-frio",
+    "nombre": "Latte frío",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 80,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "d2309d7a-4c6c-56a9-996e-6340fa6f856c",
+    "slug": "latte-caramelo",
+    "nombre": "Latte caramelo",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de caramelo",
+        "cantidad": 10,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 90,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "690aa0ff-67b5-5f84-a942-240568ea0db0",
+    "slug": "latte-caramelo-frio",
+    "nombre": "Latte caramelo frío",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de caramelo",
+        "cantidad": 10,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 100,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "618cafcd-2a13-5ae2-b825-0758d12acb91",
+    "slug": "latte-vainilla",
+    "nombre": "Latte vainilla",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de vainilla",
+        "cantidad": 12,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/latte-vainilla.jpg",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 110,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "81ab1ae7-e195-5f65-989a-53adde4c6ad8",
+    "slug": "latte-vainilla-frio",
+    "nombre": "Latte vainilla frío",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de vainilla",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/latte-vainilla-frio.jpg",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 120,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "172ff17a-684e-5a8a-933d-2f6d4744f1ab",
+    "slug": "latte-irish-cream",
+    "nombre": "Latte Irish cream",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe Irish cream",
+        "cantidad": 12,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 130,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "c4cff566-8075-567f-9649-7e7e51b96b97",
+    "slug": "latte-irish-cream-frio",
+    "nombre": "Latte Irish cream frío",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe Irish cream",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 140,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "e7949bae-f9bb-54cb-90f7-655b8feae2d3",
+    "slug": "latte-cinnamon-hazelnut",
+    "nombre": "Latte cinnamon-hazelnut",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Avellana",
+        "cantidad": 10,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Canela",
+        "cantidad": null,
+        "unidad": null,
+        "medida": "pizca",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 150,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "253a607c-5968-50ca-9acd-ab35c5588183",
+    "slug": "mocha",
+    "nombre": "Moka",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Chocolate",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "cacao",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 160,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "56ab51e7-a773-5509-b52b-e6a720c55fba",
+    "slug": "mocha-frio",
+    "nombre": "Moka frío",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Chocolate",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "cacao",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [
+      "Usar shaker para revolver."
+    ],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 170,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "a1bcc18b-1f3d-588e-97f8-b6b5a4524dde",
+    "slug": "malcriado",
+    "nombre": "Malcriado",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Jarabe de vainilla",
+        "cantidad": 7,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de caramelo",
+        "cantidad": 7,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 2,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 180,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "9188d6bb-1705-5185-9097-b1f47a1e1c8d",
+    "slug": "cold-brew",
+    "nombre": "Cold brew",
+    "categoria": "cold_brew",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Cold brew",
+        "cantidad": 60,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua natural",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "agua",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/cold-brew.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 190,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "5e248edd-ba4c-5405-83a8-815ce703dd58",
+    "slug": "cold-brew-latte",
+    "nombre": "Cold brew latte",
+    "categoria": "cold_brew",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Cold brew",
+        "cantidad": 50,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 100,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 200,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "975c0df2-4f81-5f37-82c5-8be5ec36c216",
+    "slug": "cold-brew-latte-syrup",
+    "nombre": "Cold brew latte syrup",
+    "categoria": "cold_brew",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Cold brew",
+        "cantidad": 40,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 110,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe Irish cream",
+        "cantidad": 15,
+        "unidad": "ml",
+        "opcion": "jarabe",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de vainilla",
+        "cantidad": 15,
+        "unidad": "ml",
+        "opcion": "jarabe",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de caramelo",
+        "cantidad": 12,
+        "unidad": "ml",
+        "opcion": "jarabe",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 210,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "eea489ae-add5-5c75-9818-0018c919eb19",
+    "slug": "ginger-tonic",
+    "nombre": "Ginger tonic",
+    "categoria": "cold_brew",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Cold brew",
+        "cantidad": 30,
+        "unidad": "ml",
+        "opcion": "café",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "opcion": "café",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua tónica",
+        "cantidad": null,
+        "unidad": null,
+        "medida": "½",
+        "tipo_capa": "agua",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Ginger tonic",
+        "cantidad": null,
+        "unidad": null,
+        "medida": "½",
+        "tipo_capa": "agua",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Por confirmar: a qué corresponde cada ½ (vaso o lata) y qué es «ginger tonic».",
+    "activa": true,
+    "orden": 220,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "f0c27641-982c-5d09-8f06-ffa1c6cccb2c",
+    "slug": "jamaica-brew",
+    "nombre": "Jamaica brew",
+    "categoria": "cold_brew",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Jamaica",
+        "cantidad": 60,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "jamaica",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Cold brew",
+        "cantidad": 40,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua tónica",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "agua",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 230,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "d3d47b41-3d9b-5b1a-9f09-88827acdfb1a",
+    "slug": "strawberry-brew",
+    "nombre": "Strawberry brew",
+    "categoria": "cold_brew",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Cold brew",
+        "cantidad": 40,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua tónica",
+        "cantidad": 1,
+        "unidad": "lata",
+        "tipo_capa": "agua",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Fresa",
+        "cantidad": 30,
+        "unidad": "g",
+        "tipo_capa": "fruta",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 240,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "fb5ff5fb-3b16-56fe-8d96-45d572466105",
+    "slug": "chai-latte",
+    "nombre": "Chai latte",
+    "categoria": "chai",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Chai Nativa",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "chai",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de vainilla",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 110,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/chai-latte.jpg",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 250,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "c57a2e92-7f83-5864-8a55-bf7ef71a3da0",
+    "slug": "chai-latte-frio",
+    "nombre": "Chai latte frío",
+    "categoria": "chai",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Chai Nativa",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "chai",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de vainilla",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 110,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 260,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "4ffa28f6-9002-5e01-bcf7-e3230776130b",
+    "slug": "chai-fresa",
+    "nombre": "Chai fresa",
+    "categoria": "chai",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Fresa",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "fruta",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Chai Nativa",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "chai",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de vainilla",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 110,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 270,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "458c6542-82d8-50f0-ad6e-0bc61bef65c8",
+    "slug": "chai-tonic",
+    "nombre": "Chai tonic",
+    "categoria": "chai",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Chai Nativa",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "chai",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe simple",
+        "cantidad": 10,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Tónica",
+        "cantidad": null,
+        "unidad": null,
+        "medida": "alargar",
+        "tipo_capa": "agua",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 280,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "3ca60888-208a-59fa-8a42-b0f9fe8fd538",
+    "slug": "dirty-chai",
+    "nombre": "Dirty chai",
+    "categoria": "chai",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Chai Nativa",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "chai",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de vainilla",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 110,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 290,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "8b2d12d5-4263-5843-a7db-fe23661cee36",
+    "slug": "dirty-chai-frio",
+    "nombre": "Dirty chai frío",
+    "categoria": "chai",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Chai Nativa",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "chai",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de vainilla",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 110,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 1,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 300,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "030edef8-df1a-5cd1-837d-f0f3af89494a",
+    "slug": "matcha-latte",
+    "nombre": "Matcha latte",
+    "categoria": "matcha_tes",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 160,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Matcha",
+        "cantidad": 16,
+        "unidad": "g",
+        "tipo_capa": "concentrado",
+        "variante": "matcha",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/matcha-latte.jpg",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 310,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "1802936e-c3dd-55a7-8f70-c648a2696893",
+    "slug": "matcha-latte-frio",
+    "nombre": "Matcha latte frío",
+    "categoria": "matcha_tes",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Matcha",
+        "cantidad": 15,
+        "unidad": "g",
+        "tipo_capa": "concentrado",
+        "variante": "matcha",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/matcha-latte-frio.jpg",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 320,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "ceb49ddd-4cd4-5cbd-b358-603471faf3b0",
+    "slug": "matcha-fresa",
+    "nombre": "Matcha fresa",
+    "categoria": "matcha_tes",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Fresa",
+        "cantidad": 15,
+        "unidad": "g",
+        "tipo_capa": "fruta",
+        "escala": "fija",
+        "nota": "al fondo"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Matcha",
+        "cantidad": 15,
+        "unidad": "g",
+        "tipo_capa": "concentrado",
+        "variante": "matcha",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 330,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "e3ab2f52-9241-5f85-98fd-7106d214c95c",
+    "slug": "earl-grey",
+    "nombre": "Earl Grey",
+    "categoria": "matcha_tes",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Earl Grey",
+        "cantidad": 2,
+        "unidad": "sobre",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de vainilla",
+        "cantidad": 10,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Canela",
+        "cantidad": null,
+        "unidad": null,
+        "medida": "pizca",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 340,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "4d578eed-9515-51f2-b3ae-523da1312228",
+    "slug": "infusion-caliente",
+    "nombre": "Infusión caliente",
+    "categoria": "matcha_tes",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Infusión",
+        "cantidad": 1,
+        "unidad": "sobre",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua al tiempo",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "agua",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua caliente",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "agua",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 350,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "88fbaaaa-5c36-5bc6-bed2-10b1a1a6bce1",
+    "slug": "infusion-fria",
+    "nombre": "Infusión fría",
+    "categoria": "matcha_tes",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Infusión",
+        "cantidad": 2,
+        "unidad": "sobre",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua al tiempo",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "agua",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 360,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "4fd87651-73dd-54b9-9a88-12179ff45071",
+    "slug": "chocolate-caliente",
+    "nombre": "Chocolate caliente",
+    "categoria": "matcha_tes",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Chocolate",
+        "cantidad": 30,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "cacao",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/chocolate-caliente.jpg",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 370,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "148b1948-d351-5e07-84fc-512eab0c494e",
+    "slug": "chocolate-frio",
+    "nombre": "Chocolate frío",
+    "categoria": "matcha_tes",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Chocolate",
+        "cantidad": 30,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "cacao",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [
+      "Usar shaker para revolver."
+    ],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 380,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "1f63344e-2c0e-53fe-b0ca-029077c16046",
+    "slug": "limonada",
+    "nombre": "Limonada",
+    "categoria": "matcha_tes",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Concentrado de limón",
+        "cantidad": 45,
+        "unidad": "ml",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua mineral",
+        "cantidad": null,
+        "unidad": null,
+        "opcion": "agua",
+        "tipo_capa": "agua",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua natural",
+        "cantidad": null,
+        "unidad": null,
+        "opcion": "agua",
+        "tipo_capa": "agua",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 390,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "0e141b29-82da-5daf-9112-529b98e8057a",
+    "slug": "carajillo",
+    "nombre": "Carajillo",
+    "categoria": "cocteleria",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12
+    ],
+    "vaso": "Vaso o copa",
+    "hielo_g": null,
+    "garnish": "Naranja",
+    "ingredientes": [
+      {
+        "nombre": "Licor 43",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "licor",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Controy",
+        "cantidad": 10,
+        "unidad": "ml",
+        "tipo_capa": "licor",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 2,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Syrup",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija",
+        "nota": "10 ml si lleva rodaja de naranja"
+      },
+      {
+        "nombre": "Naranja",
+        "cantidad": 1,
+        "unidad": "rodaja",
+        "tipo_capa": "fruta",
+        "escala": "fija",
+        "nota": "preguntar"
+      },
+      {
+        "nombre": "Naranja",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "garnish",
+        "escala": "fija",
+        "nota": "en vaso o copa"
+      }
+    ],
+    "pasos": [
+      "Preguntar si va shakeado."
+    ],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Por confirmar: el menú lo pone en la columna de 16 oz, pero dice «Bebida de 12 oz».",
+    "activa": true,
+    "orden": 400,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "35b83e19-217f-57c0-a5b5-4bb637bb2409",
+    "slug": "espresso-martini",
+    "nombre": "Espresso martini",
+    "categoria": "cocteleria",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz",
+    "tamanos_disponibles": [
+      16
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": "Rodaja de naranja (ofrecer)",
+    "ingredientes": [
+      {
+        "nombre": "Vodka",
+        "cantidad": 40,
+        "unidad": "ml",
+        "tipo_capa": "licor",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Licor 43",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "licor",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Simple syrup",
+        "cantidad": 10,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 2,
+        "unidad": "shot",
+        "tipo_capa": "espresso",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Naranja",
+        "cantidad": 1,
+        "unidad": "rodaja",
+        "tipo_capa": "garnish",
+        "escala": "fija",
+        "nota": "ofrecer"
+      }
+    ],
+    "pasos": [
+      "Shakeado."
+    ],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 410,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "e7bfa539-525a-5718-b7c1-83f4f16df72a",
+    "slug": "gin-tonic-raspberry",
+    "nombre": "Gin tonic raspberry",
+    "categoria": "cocteleria",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz / 32 oz",
+    "tamanos_disponibles": [
+      16,
+      32
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Gin Bombay",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "licor",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "16": 25,
+          "32": 50
+        }
+      },
+      {
+        "nombre": "Simple syrup",
+        "cantidad": 10,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "16": 10,
+          "32": 20
+        }
+      },
+      {
+        "nombre": "Berries",
+        "cantidad": 10,
+        "unidad": "ml",
+        "tipo_capa": "fruta",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "16": 10,
+          "32": 20
+        }
+      },
+      {
+        "nombre": "Tónica",
+        "cantidad": null,
+        "unidad": null,
+        "medida": "alargar",
+        "tipo_capa": "agua",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [
+      "Revolver en vaso."
+    ],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 420,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "fe2559ec-f61f-583a-937c-f699ba690227",
+    "slug": "gin-tonic-toronja",
+    "nombre": "Gin tonic toronja",
+    "categoria": "cocteleria",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz / 32 oz",
+    "tamanos_disponibles": [
+      16,
+      32
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Gin Bombay",
+        "cantidad": 30,
+        "unidad": "ml",
+        "tipo_capa": "licor",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "16": 30,
+          "32": 60
+        }
+      },
+      {
+        "nombre": "Toronja",
+        "cantidad": 1,
+        "unidad": "rodaja",
+        "tipo_capa": "fruta",
+        "escala": "fija",
+        "nota": "quebrada, para que libere sabor la cáscara"
+      },
+      {
+        "nombre": "Tónica",
+        "cantidad": null,
+        "unidad": null,
+        "medida": "alargar",
+        "tipo_capa": "agua",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 430,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "12b68020-4afb-57cb-a062-d1f43cf4b4cd",
+    "slug": "pink-lemonade",
+    "nombre": "Pink lemonade",
+    "categoria": "cocteleria",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz / 32 oz",
+    "tamanos_disponibles": [
+      16,
+      32
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Limón",
+        "cantidad": 2,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "16": 2,
+          "32": 3
+        },
+        "nota": "incluye 1 limón extra"
+      },
+      {
+        "nombre": "Concentrado de limón",
+        "cantidad": 45,
+        "unidad": "ml",
+        "tipo_capa": "otro",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "16": 45,
+          "32": 90
+        }
+      },
+      {
+        "nombre": "Agua mineral",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "agua",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Tequila blanco",
+        "cantidad": 30,
+        "unidad": "ml",
+        "tipo_capa": "licor",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "16": 30,
+          "32": 60
+        }
+      },
+      {
+        "nombre": "Fresa",
+        "cantidad": 30,
+        "unidad": "ml",
+        "tipo_capa": "fruta",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "16": 30,
+          "32": 50
+        }
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 440,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "289f6969-f9d8-5e84-9b69-af05d8857faa",
+    "slug": "dirty-lemonade",
+    "nombre": "Dirty lemonade",
+    "categoria": "cocteleria",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz / 32 oz",
+    "tamanos_disponibles": [
+      16,
+      32
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Limón",
+        "cantidad": 2,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "16": 2,
+          "32": 3
+        },
+        "nota": "incluye 1 limón extra"
+      },
+      {
+        "nombre": "Concentrado de limón",
+        "cantidad": 45,
+        "unidad": "ml",
+        "tipo_capa": "otro",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "16": 45,
+          "32": 90
+        }
+      },
+      {
+        "nombre": "Agua mineral",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "agua",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Tequila blanco",
+        "cantidad": 30,
+        "unidad": "ml",
+        "tipo_capa": "licor",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "16": 30,
+          "32": 60
+        }
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 450,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "144d7fd4-c69a-5554-9919-ac11c9426d1a",
+    "slug": "stoli-pepino",
+    "nombre": "Stoli pepino",
+    "categoria": "cocteleria",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz",
+    "tamanos_disponibles": [
+      16
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Concentrado de limón",
+        "cantidad": 45,
+        "unidad": "ml",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua mineral",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "agua",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Stoli pepino",
+        "cantidad": 45,
+        "unidad": "ml",
+        "tipo_capa": "licor",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Tajín",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "otro",
+        "escala": "fija",
+        "nota": "dentro de la bebida"
+      },
+      {
+        "nombre": "Pepino",
+        "cantidad": null,
+        "unidad": null,
+        "medida": "dos medias rodajas",
+        "tipo_capa": "otro",
+        "escala": "fija",
+        "nota": "dentro del vaso"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Hasta agotar existencias.",
+    "activa": true,
+    "orden": 460,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "249c00eb-fe9a-51c2-b9b7-3b5f5a17a368",
+    "slug": "mezcalita-jamaica",
+    "nombre": "Mezcalita jamaica",
+    "categoria": "cocteleria",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz",
+    "tamanos_disponibles": [
+      16
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Jamaica",
+        "cantidad": 170,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "jamaica",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Mezcal",
+        "cantidad": 30,
+        "unidad": "ml",
+        "tipo_capa": "licor",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 2,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 470,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "f760016d-6f7b-5ebf-9675-ba60d9ca350d",
+    "slug": "mezcalita-maracuya",
+    "nombre": "Mezcalita maracuyá",
+    "categoria": "cocteleria",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz",
+    "tamanos_disponibles": [
+      16
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Maracuyá",
+        "cantidad": 60,
+        "unidad": "ml",
+        "tipo_capa": "fruta",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe simple",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Mezcal",
+        "cantidad": 30,
+        "unidad": "ml",
+        "tipo_capa": "licor",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Agua mineral",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "agua",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Por confirmar: el menú da maracuyá, jarabe y mezcal sin unidad; se cargaron en ml.",
+    "activa": true,
+    "orden": 480,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "8403bb9e-4276-52e3-8313-c5e762319c89",
+    "slug": "fig",
+    "nombre": "Fig",
+    "categoria": "cocteleria",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz",
+    "tamanos_disponibles": [
+      16
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Higo",
+        "cantidad": 40,
+        "unidad": "g",
+        "tipo_capa": "fruta",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Tónica",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "agua",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Gin",
+        "cantidad": 35,
+        "unidad": "g",
+        "tipo_capa": "licor",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 490,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "fed37769-48dd-582d-9ed2-84d4cd9e7331",
+    "slug": "citricos",
+    "nombre": "Cítricos",
+    "categoria": "cocteleria",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz",
+    "tamanos_disponibles": [
+      16
+    ],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Concentrado",
+        "cantidad": 45,
+        "unidad": "g",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Naranja",
+        "cantidad": 20,
+        "unidad": "g",
+        "tipo_capa": "fruta",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Mezcal",
+        "cantidad": 35,
+        "unidad": "g",
+        "tipo_capa": "licor",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": true,
+    "orden": 500,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "24f529da-af31-55e5-a589-ac4d4e8d25b0",
+    "slug": "cold-foam",
+    "nombre": "Cold foam",
+    "categoria": "extras",
+    "servicio": "aqui",
+    "temperatura": null,
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Leche",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Crema para batir",
+        "cantidad": 25,
+        "unidad": "ml",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jarabe de elección",
+        "cantidad": 10,
+        "unidad": "ml",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [
+      "Mezclar todo en jarrita hasta que quede texturizado."
+    ],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 510,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "0e68ee5d-83f9-5866-862d-4b8c341c92dc",
+    "slug": "chocolate-syrup",
+    "nombre": "Chocolate syrup",
+    "categoria": "extras",
+    "servicio": "aqui",
+    "temperatura": null,
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Cocoa",
+        "cantidad": 40,
+        "unidad": "g",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Receta incompleta: el menú solo dice la cocoa.",
+    "activa": false,
+    "orden": 520,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "36ca28a2-b470-5b9c-840f-fa22965ef110",
+    "slug": "mayo-chiltepin",
+    "nombre": "Mayo chiltepín",
+    "categoria": "extras",
+    "servicio": "aqui",
+    "temperatura": null,
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "diente",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Chiltepín",
+        "cantidad": 8,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Mayonesa",
+        "cantidad": 180,
+        "unidad": "g",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Crema",
+        "cantidad": 180,
+        "unidad": "g",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": 2,
+        "unidad": "g",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche",
+      "huevo"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 530,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "fd2c36bf-9f64-509c-9d9f-95e2a583fed5",
+    "slug": "chapata-pesto-y-salami",
+    "nombre": "Chapata pesto y salami",
+    "categoria": "comida",
+    "servicio": "aqui",
+    "temperatura": null,
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Marinara",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Pesto",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jamón",
+        "cantidad": 2,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Salami",
+        "cantidad": 4,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Queso",
+        "cantidad": 1.5,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 540,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "454736b9-e9bc-539f-91b3-5625de048b36",
+    "slug": "jamon-y-queso",
+    "nombre": "Jamón y queso",
+    "categoria": "comida",
+    "servicio": "aqui",
+    "temperatura": null,
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Mayo chiltepín",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Jamón",
+        "cantidad": 2,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Queso",
+        "cantidad": 1.5,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche",
+      "huevo"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 550,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "163680bf-f7e0-5f3e-950c-996d3a35449a",
+    "slug": "greens-n-mayo",
+    "nombre": "Greens n mayo",
+    "categoria": "comida",
+    "servicio": "aqui",
+    "temperatura": null,
+    "rendimiento_base_oz": null,
+    "rendimiento": "",
+    "tamanos_disponibles": [],
+    "vaso": "",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Jamón",
+        "cantidad": 2,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Salami",
+        "cantidad": 3,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Queso",
+        "cantidad": 1.5,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Mayo chiltepín",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Cebolla curtida",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Pepino",
+        "cantidad": 6,
+        "unidad": "pza",
+        "tipo_capa": "otro",
+        "escala": "fija"
+      },
+      {
+        "nombre": "Mezcla de lechugas",
+        "cantidad": null,
+        "unidad": null,
+        "tipo_capa": "otro",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [],
+    "parametros": {},
+    "parametros_por_tamano": {},
+    "foto_url": "",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche",
+      "huevo"
+    ],
+    "notas": null,
+    "activa": true,
+    "orden": 560,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "c8ea8527-2ab6-5d0e-a8b4-fd8be2d6b5e8",
+    "slug": "espresso-macchiato",
+    "nombre": "Espresso macchiato",
+    "categoria": "espresso",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 4,
+    "rendimiento": "4 oz",
+    "tamanos_disponibles": [
+      4
+    ],
+    "vaso": "Taza de espresso 4 oz, precalentada",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "4": 36
+        }
+      },
+      {
+        "nombre": "Espuma de leche",
+        "cantidad": 15,
+        "unidad": "ml",
+        "tipo_capa": "espuma",
+        "escala": "fija",
+        "nota": "una cucharada de microespuma, al centro"
+      }
+    ],
+    "pasos": [
+      "Extrae el espresso directo en la taza.",
+      "Texturiza un fondo de leche entera en la jarra pequeña hasta 60 °C, con bastante aire.",
+      "Golpea la jarra en la barra y gírala para unir la espuma.",
+      "Pon la espuma de leche en el centro del espresso, con cuchara.",
+      "Sirve sin remover."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina",
+      "temperatura_texturizado_c": 60
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/espresso-macchiato.jpg",
+    "leches_alternativas": [
+      "avena",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": null,
+    "activa": false,
+    "orden": 570,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "ee91c1ed-cfcd-5dba-a06e-fe2af6a08a15",
+    "slug": "v60",
+    "nombre": "V60",
+    "categoria": "filtrado",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12
+    ],
+    "vaso": "Taza cerámica 12 oz",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Café filtrado V60",
+        "cantidad": 280,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "proporcional",
+        "nota": "20 g de café · 320 g de agua"
+      }
+    ],
+    "pasos": [
+      "Enjuaga el filtro de papel con agua caliente y desecha esa agua.",
+      "Muele la dosis de café y nivela la cama en el filtro.",
+      "Tara la báscula y arranca el cronómetro.",
+      "Preinfusión: moja todo el café en espiral y espera hasta 0:35.",
+      "Vierte el resto del agua en espiral, en tres vertidos: hasta la mitad del total (1:05), hasta tres cuartos (1:40) y hasta completarla (2:10).",
+      "Gira suavemente el cono y deja drenar: debe terminar entre 2:45 y 3:15.",
+      "Sirve en la taza precalentada."
+    ],
+    "parametros": {
+      "ratio": "1:16",
+      "dosis_g": 20,
+      "agua_g": 320,
+      "rendimiento_g": 280,
+      "tiempo_extraccion_s": 180,
+      "temperatura_agua_c": 94,
+      "molienda": "media-fina"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/v60.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Si termina antes de 2:45, afina la molienda; si pasa de 3:15, ábrela.",
+    "activa": false,
+    "orden": 580,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "99059fa8-634e-5f71-99c5-cbd8634c1374",
+    "slug": "chemex",
+    "nombre": "Chemex",
+    "categoria": "filtrado",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz",
+    "tamanos_disponibles": [
+      16
+    ],
+    "vaso": "Taza cerámica 16 oz (se sirve desde la Chemex)",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Café filtrado Chemex",
+        "cantidad": 420,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "proporcional",
+        "nota": "30 g de café · 480 g de agua"
+      }
+    ],
+    "pasos": [
+      "Coloca el filtro con la parte de tres capas hacia el pico y enjuágalo; desecha el agua.",
+      "Muele la dosis de café y nivélala en el filtro.",
+      "Preinfusión: moja todo el café y espera 45 s.",
+      "Vierte en espiral hasta la mitad del agua (1:30) y luego hasta completarla (2:30), con el nivel siempre constante.",
+      "Deja drenar: debe terminar entre 4:00 y 4:45.",
+      "Retira el filtro, gira la Chemex para mezclar y sirve."
+    ],
+    "parametros": {
+      "ratio": "1:16",
+      "dosis_g": 30,
+      "agua_g": 480,
+      "rendimiento_g": 420,
+      "tiempo_extraccion_s": 270,
+      "temperatura_agua_c": 94,
+      "molienda": "media-gruesa"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/chemex.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": false,
+    "orden": 590,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "3df06054-2663-539c-a900-7900875027eb",
+    "slug": "aeropress",
+    "nombre": "Aeropress",
+    "categoria": "filtrado",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 8,
+    "rendimiento": "8 oz",
+    "tamanos_disponibles": [
+      8
+    ],
+    "vaso": "Taza cerámica 8 oz",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Café Aeropress",
+        "cantidad": 200,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "proporcional",
+        "nota": "15 g de café · 225 g de agua"
+      }
+    ],
+    "pasos": [
+      "Pon el filtro de papel en la tapa y enjuágalo con agua caliente.",
+      "Arma la Aeropress en modo invertido y añade la dosis de café molido.",
+      "Arranca el cronómetro y vierte toda el agua a 85 °C.",
+      "Remueve 3 veces y coloca la tapa con el filtro.",
+      "A 1:30 voltea sobre la taza y presiona despacio durante 30 s.",
+      "Para de presionar en cuanto oigas el siseo."
+    ],
+    "parametros": {
+      "ratio": "1:15",
+      "dosis_g": 15,
+      "agua_g": 225,
+      "rendimiento_g": 200,
+      "tiempo_extraccion_s": 120,
+      "temperatura_agua_c": 85,
+      "molienda": "media-fina"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/aeropress.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": false,
+    "orden": 600,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "b6934d3d-8055-5a90-bd67-e6cb16b95429",
+    "slug": "cafe-del-dia",
+    "nombre": "Café de filtro del día",
+    "categoria": "filtrado",
+    "servicio": "aqui",
+    "temperatura": "caliente",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      8,
+      12,
+      16
+    ],
+    "vaso": "Taza cerámica 8 / 12 / 16 oz",
+    "hielo_g": null,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Café de filtro (termo)",
+        "cantidad": 300,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "proporcional",
+        "nota": "deja 2 cm libres si piden leche"
+      }
+    ],
+    "pasos": [
+      "Revisa la hora anotada en el termo: el café dura 60 min; si ya pasó, prepara un lote nuevo.",
+      "Lote nuevo: muele la dosis de café por cada litro de agua y prepáralo en la cafetera de filtro a 94 °C.",
+      "Sirve el café desde el termo.",
+      "Si el cliente pide leche, deja 2 cm libres y ofrécela aparte."
+    ],
+    "parametros": {
+      "ratio": "1:16.7",
+      "dosis_g": 60,
+      "agua_g": 1000,
+      "tiempo_extraccion_s": 300,
+      "temperatura_agua_c": 94,
+      "molienda": "media"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/cafe-del-dia.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Anota la hora en el termo cada vez que prepares un lote.",
+    "activa": false,
+    "orden": 610,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "963a0a6a-15e1-5ede-bb9b-65c584afa054",
+    "slug": "cold-brew-cold-foam",
+    "nombre": "Cold brew con cold foam de vainilla",
+    "categoria": "frio",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 16,
+    "rendimiento": "16 oz",
+    "tamanos_disponibles": [
+      16
+    ],
+    "vaso": "Vaso PET 16 oz",
+    "hielo_g": 140,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Hielo",
+        "cantidad": 140,
+        "unidad": "g",
+        "tipo_capa": "hielo",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Concentrado de cold brew",
+        "cantidad": 140,
+        "unidad": "ml",
+        "tipo_capa": "cafe_filtrado",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Agua fría filtrada",
+        "cantidad": 90,
+        "unidad": "ml",
+        "tipo_capa": "agua",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Cold foam de vainilla",
+        "cantidad": 60,
+        "unidad": "ml",
+        "tipo_capa": "espuma",
+        "escala": "proporcional",
+        "nota": "40 ml de leche descremada + 10 ml de crema para batir + 10 ml de jarabe de vainilla"
+      }
+    ],
+    "pasos": [
+      "Llena el vaso con el hielo.",
+      "Agrega el concentrado de cold brew y el agua; remueve 3 veces.",
+      "En una jarrita, bate la leche descremada, la crema y el jarabe de vainilla con el espumador de mano 15 s, hasta que espese.",
+      "Vierte el cold foam despacio sobre una cuchara para que quede flotando.",
+      "Sirve con tapa sin popote o con popote corto, para que se beba a través de la espuma."
+    ],
+    "parametros": {
+      "ratio": "1:8 (concentrado)",
+      "dosis_g": 125,
+      "agua_g": 1000,
+      "molienda": "gruesa",
+      "tiempo_infusion_min": 1080
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/cold-brew-cold-foam.jpg",
+    "leches_alternativas": [],
+    "alergenos": [
+      "leche"
+    ],
+    "notas": "El concentrado es el mismo del cold brew.",
+    "activa": false,
+    "orden": 620,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "e7634b5a-51a3-527e-b274-62d8aff8b971",
+    "slug": "espresso-tonic",
+    "nombre": "Espresso tonic",
+    "categoria": "frio",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12
+    ],
+    "vaso": "Vaso de vidrio 12 oz",
+    "hielo_g": 120,
+    "garnish": "Rodaja de naranja",
+    "ingredientes": [
+      {
+        "nombre": "Hielo",
+        "cantidad": 120,
+        "unidad": "g",
+        "tipo_capa": "hielo",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Agua tónica",
+        "cantidad": 150,
+        "unidad": "ml",
+        "tipo_capa": "agua",
+        "escala": "proporcional",
+        "nota": "bien fría, por el borde"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "12": 36
+        },
+        "nota": "despacio sobre el hielo, para que flote"
+      },
+      {
+        "nombre": "Rodaja de naranja",
+        "cantidad": 1,
+        "unidad": "pza",
+        "tipo_capa": "garnish",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [
+      "Llena el vaso con el hielo.",
+      "Vierte la tónica por el borde, sin agitar, para que no pierda gas.",
+      "Extrae el espresso en una jarrita aparte.",
+      "Viértelo despacio sobre el hielo para que quede en capa encima de la tónica.",
+      "Pon la rodaja de naranja en el borde y sirve sin remover."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina"
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/espresso-tonic.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": null,
+    "activa": false,
+    "orden": 630,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "7713b7a3-aee9-5ffd-8294-d02f0c0c5b74",
+    "slug": "iced-latte-avena",
+    "nombre": "Iced latte de avena",
+    "categoria": "frio",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12,
+      16
+    ],
+    "vaso": "Vaso PET 12 / 16 oz",
+    "hielo_g": 120,
+    "garnish": null,
+    "ingredientes": [
+      {
+        "nombre": "Hielo",
+        "cantidad": 120,
+        "unidad": "g",
+        "tipo_capa": "hielo",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Bebida de avena barista",
+        "cantidad": 180,
+        "unidad": "ml",
+        "tipo_capa": "leche",
+        "escala": "proporcional",
+        "nota": "bien fría, agitar el envase antes"
+      },
+      {
+        "nombre": "Espresso",
+        "cantidad": 36,
+        "unidad": "g",
+        "tipo_capa": "espresso",
+        "escala": "por_tamano",
+        "cantidades_por_tamano": {
+          "12": 36,
+          "16": 54
+        },
+        "nota": "triple en 16 oz; encima, sin remover"
+      }
+    ],
+    "pasos": [
+      "Llena el vaso con el hielo.",
+      "Agrega la bebida de avena fría.",
+      "Extrae el espresso en una jarrita aparte.",
+      "Viértelo despacio sobre el hielo para que quede la capa oscura arriba.",
+      "Tapa y sirve con popote; el cliente lo mezcla."
+    ],
+    "parametros": {
+      "ratio": "1:2",
+      "dosis_g": 18,
+      "rendimiento_g": 36,
+      "tiempo_extraccion_s": 28,
+      "temperatura_agua_c": 93,
+      "molienda": "fina"
+    },
+    "parametros_por_tamano": {
+      "16": {
+        "dosis_g": 27,
+        "rendimiento_g": 54
+      }
+    },
+    "foto_url": "/fotos/iced-latte-avena.jpg",
+    "leches_alternativas": [
+      "entera",
+      "almendra",
+      "deslactosada"
+    ],
+    "alergenos": [
+      "gluten (avena)"
+    ],
+    "notas": null,
+    "activa": false,
+    "orden": 640,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "id": "b639ba13-c2a4-5293-838d-3713c4c53f53",
+    "slug": "limonada-hibisco",
+    "nombre": "Limonada de hibisco",
+    "categoria": "sin_cafe",
+    "servicio": "aqui",
+    "temperatura": "frio",
+    "rendimiento_base_oz": 12,
+    "rendimiento": "12 oz",
+    "tamanos_disponibles": [
+      12,
+      16
+    ],
+    "vaso": "Vaso PET 12 / 16 oz",
+    "hielo_g": 120,
+    "garnish": "Rodaja de limón",
+    "ingredientes": [
+      {
+        "nombre": "Jarabe simple",
+        "cantidad": 18,
+        "unidad": "ml",
+        "tipo_capa": "jarabe",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Jugo de limón",
+        "cantidad": 24,
+        "unidad": "ml",
+        "tipo_capa": "otro",
+        "escala": "proporcional",
+        "nota": "exprimido del día"
+      },
+      {
+        "nombre": "Infusión concentrada de hibisco",
+        "cantidad": 90,
+        "unidad": "ml",
+        "tipo_capa": "concentrado",
+        "variante": "jamaica",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Hielo",
+        "cantidad": 120,
+        "unidad": "g",
+        "tipo_capa": "hielo",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Agua mineral",
+        "cantidad": 90,
+        "unidad": "ml",
+        "tipo_capa": "agua",
+        "escala": "proporcional"
+      },
+      {
+        "nombre": "Rodaja de limón",
+        "cantidad": 1,
+        "unidad": "pza",
+        "tipo_capa": "garnish",
+        "escala": "fija"
+      }
+    ],
+    "pasos": [
+      "Pon el jarabe y el jugo de limón en el vaso.",
+      "Agrega la infusión concentrada de hibisco y mezcla.",
+      "Llena con el hielo.",
+      "Completa con el agua mineral sin remover, para que conserve el gas.",
+      "Pon la rodaja de limón en el borde."
+    ],
+    "parametros": {
+      "temperatura_agua_c": 95,
+      "tiempo_infusion_min": 10
+    },
+    "parametros_por_tamano": {},
+    "foto_url": "/fotos/limonada-hibisco.jpg",
+    "leches_alternativas": [],
+    "alergenos": [],
+    "notas": "Infusión concentrada: 40 g de flor de hibisco por litro de agua a 95 °C, 10 min; colar, enfriar y rotular. Dura 3 días refrigerada.",
+    "activa": false,
+    "orden": 650,
+    "actualizada_en": "2026-12-12T12:00:00+00:00"
+  }
+]

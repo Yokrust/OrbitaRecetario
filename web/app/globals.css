@@ -1,0 +1,270 @@
+@import "tailwindcss";
+
+/*
+ * Tokens de design/v2/tokens.json (Figma IA4V3rL5uczgNrKl1pREwU, «Color v2» y
+ * «Dimensiones v2»). Se vacía la paleta de Tailwind para que solo existan los
+ * colores del diseño. `static`: las de categoría y capa se usan desde JS con var().
+ *
+ * Paleta oscura. Los nombres dicen el papel, no el color: `porcelana` es el fondo,
+ * `superficie` lo que va encima y `tostado` el texto y lo seleccionado.
+ */
+@theme static {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --color-porcelana: #121614;
+  --color-superficie: #1c211f;
+  --color-tostado: #f1ece4;
+  --color-acero: #a6aeab;
+  --color-linea: #363d3a;
+  --color-borde-control: #7b8481;
+  --color-pulsado: #3a433f;
+  --color-tostado-pulsado: #cdc6bb;
+  --color-control: #2b322f;
+  --color-velo-foto: rgba(18, 22, 20, 0.2);
+  --color-numero-claro: #ffffff;
+  --color-numero-oscuro: #1c211f;
+  /* Lo que falta al guardar: solo en bordes de 2, icono y texto, nunca solo. */
+  --color-falta: #ffb4a3;
+  /* Detrás de los avisos que piden una decisión. */
+  --color-velo: rgba(18, 22, 20, 0.78);
+
+  /* categoría: nunca llevan texto ni van solas; la categoría siempre está escrita */
+  --color-cat-espresso: #ec6a35;
+  --color-cat-espresso-tinte: #3d2d23;
+  --color-cat-cold-brew: #4fa4e0;
+  --color-cat-cold-brew-tinte: #24363e;
+  --color-cat-chai: #e070b4;
+  --color-cat-chai-tinte: #3b2e37;
+  --color-cat-matcha-tes: #5fb573;
+  --color-cat-matcha-tes-tinte: #27392c;
+  --color-cat-limonadas: #d6d94a;
+  --color-cat-limonadas-tinte: #3a3e27;
+  --color-cat-cocteleria: #9c8cf2;
+  --color-cat-cocteleria-tinte: #303241;
+  --color-cat-extras: #9aa7af;
+  --color-cat-extras-tinte: #303636;
+  --color-cat-comida: #cfa52e;
+  --color-cat-comida-tinte: #393621;
+  /* Solo las usan las recetas de ejemplo, hoy ocultas. */
+  --color-cat-filtrado: #db7266;
+  --color-cat-filtrado-tinte: #3b2e2a;
+  --color-cat-frio: #5ba3d2;
+  --color-cat-frio-tinte: #26363c;
+  --color-cat-sin-cafe: #93b85b;
+  --color-cat-sin-cafe-tinte: #2f3929;
+
+  /* capas del vaso */
+  --color-capa-jarabe: #d5953a;
+  --color-capa-hielo: #d3e6ee;
+  --color-capa-hielo-cubo: #8fb4c6;
+  --color-capa-leche: #e9dfcf;
+  --color-capa-espuma: #faf6ee;
+  --color-capa-espresso: #84502f;
+  --color-capa-cafe-filtrado: #b0603a;
+  --color-capa-agua: #9cc7dc;
+  --color-capa-concentrado: #c49259;
+  --color-capa-concentrado-matcha: #8baa48;
+  --color-capa-concentrado-cacao: #9d685a;
+  --color-capa-concentrado-jamaica: #c04a69;
+  --color-capa-fruta: #ec95a4;
+  --color-capa-licor: #c9bfe2;
+  --color-capa-otro: #e2d688;
+
+  --font-sans: var(--font-hanken), system-ui, sans-serif;
+
+  /* Estilos de texto v2: 400 para leer, 500 para nombrar, 600 para cantidades y títulos */
+  --text-cantidad: 40px;
+  --text-cantidad--line-height: 44px;
+  --text-cantidad--letter-spacing: -0.015em;
+  --text-cantidad--font-weight: 600;
+  --text-medida: 28px;
+  --text-medida--line-height: 44px;
+  --text-medida--font-weight: 600;
+  /* Ficha de solo insumos */
+  --text-cantidad-grande: 56px;
+  --text-cantidad-grande--line-height: 60px;
+  --text-cantidad-grande--letter-spacing: -0.02em;
+  --text-cantidad-grande--font-weight: 600;
+  --text-medida-grande: 36px;
+  --text-medida-grande--line-height: 60px;
+  --text-medida-grande--letter-spacing: -0.015em;
+  --text-medida-grande--font-weight: 600;
+  --text-insumo: 22px;
+  --text-insumo--line-height: 28px;
+  --text-insumo--font-weight: 500;
+  --text-nombre: 36px;
+  --text-nombre--line-height: 40px;
+  --text-nombre--letter-spacing: -0.015em;
+  --text-nombre--font-weight: 500;
+  --text-parametro: 32px;
+  --text-parametro--line-height: 36px;
+  --text-parametro--letter-spacing: -0.01em;
+  --text-parametro--font-weight: 500;
+  --text-marca: 28px;
+  --text-marca--line-height: 32px;
+  --text-marca--letter-spacing: -0.02em;
+  --text-marca--font-weight: 600;
+  --text-tarjeta: 20px;
+  --text-tarjeta--line-height: 24px;
+  --text-tarjeta--letter-spacing: -0.005em;
+  --text-tarjeta--font-weight: 500;
+  --text-titulo: 19px;
+  --text-titulo--line-height: 24px;
+  --text-titulo--letter-spacing: -0.003em;
+  --text-titulo--font-weight: 600;
+  --text-etiqueta: 19px;
+  --text-etiqueta--line-height: 24px;
+  --text-etiqueta--font-weight: 500;
+  --text-cuerpo: 19px;
+  --text-cuerpo--line-height: 28px;
+  --text-cuerpo--font-weight: 400;
+  --text-unidad: 18px;
+  --text-unidad--line-height: 24px;
+  --text-unidad--letter-spacing: 0;
+  --text-unidad--font-weight: 400;
+  --text-secundario: 16px;
+  --text-secundario--line-height: 20px;
+  --text-secundario--font-weight: 400;
+
+  --spacing-tactil: 56px;
+  --spacing-tamano: 64px;
+  --spacing-margen: 32px;
+  --spacing-riel: 216px;
+
+  --radius-s: 4px;
+  --radius-m: 12px;
+
+  /* La ficha en tres columnas (224 + 448 + resto) necesita este ancho. */
+  --breakpoint-barra: 1240px;
+
+  /* v4: nombre de la bebida en celular y en horizontal baja; nombre corto de los vasos del estante en celular. */
+  --text-nombre-compacto: 28px;
+  --text-nombre-compacto--line-height: 32px;
+  --text-nombre-compacto--letter-spacing: -0.015em;
+  --text-nombre-compacto--font-weight: 500;
+  --text-pequeno: 14px;
+  --text-pequeno--line-height: 18px;
+}
+
+/*
+ * Disposiciones de design/v4/README.md («Cortes»). Por debajo de 1240 se recoloca todo; `barra` y lo que
+ * no lleva prefijo es la v10. Ninguna de estas coincide desde 1240, salvo `ancha`, que añade por encima de 1280.
+ */
+@custom-variant cel (@media (width < 600px));
+@custom-variant media (@media (600px <= width < 1240px));
+@custom-variant chica (@media (width < 1240px));
+/* «alto > ancho» es vertical; un cuadrado ya es horizontal. `orientation: portrait` incluye el cuadrado: no sirve. */
+@custom-variant vertical (@media (600px <= width < 1240px) and (aspect-ratio < 1));
+@custom-variant horizontal (@media (600px <= width < 1240px) and (aspect-ratio >= 1) and (height >= 560px));
+@custom-variant baja (@media (600px <= width < 1240px) and (aspect-ratio >= 1) and (height < 560px));
+@custom-variant ancha (@media (width >= 1281px));
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background: var(--color-porcelana);
+    color: var(--color-tostado);
+    -webkit-tap-highlight-color: transparent;
+    /* Evita el zoom por doble toque con dedos mojados. */
+    touch-action: manipulation;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: var(--text-cuerpo);
+    line-height: var(--text-cuerpo--line-height);
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    overscroll-behavior: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  input,
+  textarea {
+    user-select: text;
+    -webkit-user-select: text;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-tostado);
+    outline-offset: 2px;
+  }
+
+  input[type="search"]::-webkit-search-cancel-button {
+    display: none;
+  }
+}
+
+/*
+ * Vaso, capas, guías y filas al cambiar de tamaño o de vaso, y en el formulario con cada toque.
+ * Chrome anima `d`, `y` y `height` de SVG como propiedades CSS. Los líquidos se mueven en lib/motor.ts.
+ */
+.montaje-animado,
+.montaje-animado .mueve {
+  transition: 240ms cubic-bezier(0, 0, 0.2, 1);
+  transition-property: y, height, d, transform;
+}
+
+.armar-animado .mueve {
+  transition: 160ms cubic-bezier(0, 0, 0.2, 1);
+  transition-property: d, transform;
+}
+
+/* Muescas y barras del sistema (viewport-fit=cover). En la tablet de la barra valen 0. */
+.zona-segura {
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+/* Ratón: al pasar por encima, el fondo de `pulsado` al 60 %. Con el dedo no existe. */
+@media (hover: hover) and (pointer: fine) {
+  [class*="active:bg-pulsado"]:hover {
+    background-color: color-mix(in srgb, var(--color-pulsado) 60%, transparent);
+  }
+}
+
+.toast {
+  animation: toast 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+@keyframes toast {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+/* Al guardar: la despensa sale, el estante se va y el vaso ocupa su sitio de la ficha. */
+.formulario [data-sale] {
+  transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+}
+.formulario [data-sale="despensa"] {
+  transition: transform 240ms;
+}
+.formulario [data-sale="funde"] {
+  transition: opacity 160ms;
+}
+.formulario [data-sale="vaso"] {
+  transform-origin: 0 0;
+  transition: transform 360ms;
+}
+.formulario.guardada [data-sale="despensa"] {
+  transform: translateX(100%);
+}
+.formulario.guardada [data-sale="funde"] {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .montaje-animado,
+  .montaje-animado .mueve,
+  .armar-animado .mueve,
+  .formulario [data-sale] {
+    transition: none !important;
+  }
+  .toast {
+    animation: none;
+  }
+}
